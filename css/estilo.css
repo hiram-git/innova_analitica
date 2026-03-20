@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+
+/*body {
+
+}
+
+.login,
+.image {
+  min-height: 100vh;
+}
+
+.bg-image {
+  background-image: url('../imgs/fondo_principal.jpg') !important;
+  background-color: #cccccc;
+
+  background-size:100%;
+  background-repeat: no-repeat;
+}
+
+.btn-primary {
+
+    background-color: #4AAAA5 !important;
+    border-color: #4AAAA5 !important;
+}
+
+.form-control{
+    border: 1px solid black !important;
+}
+
+.progress {
+    font-size: 1.3rem !important;
+    line-height: 1.1 !important;
+}
+
+.progress-container .progress {
+    height: 2px !important;
+}
+
+.fc-button-group {
+  display: contents !important;
+}*/
+
+.category, .card-category {
+  color: #171717 !important;
+}
+
+.card-calendar table td {
+  text-align: left !important; 
+}
+
+h3, .h3 {
+  font-size: 1.5em !important;
+}
+
+h6, .h6 {
+  font-size: 0em !important;
+}
+
+.bootstrap-select:not(.input-group-btn), .bootstrap-select[class*="col-"] {
+  margin: 10px 1px;
+}
+
+.input-group, .form-group {
+  margin: 10px 1px;
+}
+
+.card label {
+  font-size: 1.2em !important;
+}
+
+.progress-container .progress .progress-value {
+  font-size: 1.2571em !important;
+  top: 33px !important;
+}
+
+.page-link {
+  border: 0px solid #dee2e6 !important;
+}
+
+  
+/*
+.pagination {
+  display: inline-flex !important;
+}*/
+
+/*
+.table-responsive {
+  @each $breakpoint in map-keys($grid-breakpoints) {
+    $next: breakpoint-next($breakpoint, $grid-breakpoints);
+    $infix: breakpoint-infix($next, $grid-breakpoints);
+
+    &#{$infix} {
+      @include media-breakpoint-down($breakpoint) {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        -ms-overflow-style: -ms-autohiding-scrollbar; // See https://github.com/twbs/bootstrap/pull/10057
+
+        // Prevent double border on horizontal scroll due to use of `display: block;`
+        > .table-bordered {
+          border: 0;
+        }
+      }
+    }
+  }
+}*/
